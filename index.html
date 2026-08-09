@@ -1,0 +1,54 @@
+<!--versão mais moderna do html-->
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><!--cabeça-configurações-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src=" https://js.puter.com/v2/ "></script>
+    <title>CONTROLE DE GASTOS</title>
+</head>
+<body><!--Toda a parte visível do site-->
+
+    <div>
+      <h1>📸 Controle Financeiro</h1>
+      <p class="topo">Fotografe o comprovante. A IA anota pra você.</p>
+    </div>
+
+    <div class="caixa-total"> 
+      <p class="gasto-unitario">Total gasto</p>
+      <h2 class="total-gasto">R$ 0,00</h2>
+      <p class="comprovantes">0 comprovantes lidos</p>
+    </div>
+
+        <!-- INPUT PARA SELECIONAR IMAGENS -->
+        <div>
+
+            <label><!-- tag etiqueta -->
+                📄 Toque para fotografar o comprovante
+          <input class="imagem" onchange="lerImagem()" type="file" accept="image/*">
+          <!--change - mudar-->
+          </label>
+          </div>
+
+          <div class="lista-comprovantes">
+
+        </div>
+
+
+
+
+
+
+
+        <!--tipo = arquivo / aceita - imagens-->
+    
+
+</body>
+
+  <script src="scripts.js"></script><!--Sempre conectar o javascript depois do body-->
+
+</html>
